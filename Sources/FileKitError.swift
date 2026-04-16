@@ -87,7 +87,7 @@ public enum FileKitError: Error {
 // MARK: - Message
 extension FileKitError {
 
-    /// The reason for why the error occured.
+    /// The reason for why the error occurred.
     public var message: String {
         switch self {
         case let .fileDoesNotExist(path):
